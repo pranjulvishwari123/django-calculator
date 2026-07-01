@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: rgb(67, 0, 87);
+    background: #d0a2ed;
+}
+
+.field{
+    margin-bottom: 20px;
+    
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    
+    
+}
+
+input,
+select{
+    width: 250px;
+    padding: 8px;
+    background: #d9c6e3;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+    color: rgb(47, 2, 81);
+    background: #aaa5b3;
+}
+
+hr{
+    margin: 20px 0;
+}
